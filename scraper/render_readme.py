@@ -112,7 +112,7 @@ def render(state):
                    "|---|---|---|---|---|---|\n")
         for j in rows:
             badge = " 🆕" if j.get("first_seen", "") >= cutoff else ""
-            out.append("| [{}]({}){} | {} | {} | {} | {} |\n".format(
+            out.append("| [{}]({}){} | {} | {} | {} | {} | {} |\n".format(
                 _md_escape(j["title"]), j["url"], badge,
                 j.get("category") or "—",
                 "/".join(j.get("degrees") or []) or "—",
