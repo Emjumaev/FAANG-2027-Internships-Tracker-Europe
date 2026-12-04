@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-04 07:59:32 UTC** · 📌 **170** open internships
+> 🕐 Last updated: **2026-12-04 20:53:54 UTC** · 📌 **174** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -21,7 +21,7 @@ API every 6 hours by GitHub Actions.
 | Airbnb | — |
 | [Amazon](#amazon) | 41 |
 | Anthropic | — |
-| [Apple](#apple) | 16 |
+| [Apple](#apple) | 17 |
 | Bloomberg | — |
 | [Cisco](#cisco) | 1 |
 | Cloudflare | — |
@@ -30,12 +30,12 @@ API every 6 hours by GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 8 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 8 |
+| [IBM](#ibm) | 9 |
 | [Intel](#intel) | 17 |
 | Jane Street | — |
 | Mastercard | — |
 | [Meta](#meta) | 25 |
-| [Microsoft](#microsoft) | 8 |
+| [Microsoft](#microsoft) | 7 |
 | [NVIDIA](#nvidia) | 11 |
 | Netflix | — |
 | OpenAI | — |
@@ -46,7 +46,7 @@ API every 6 hours by GitHub Actions.
 | Salesforce | — |
 | Snap | — |
 | [Snowflake](#snowflake) | 5 |
-| Spotify | — |
+| [Spotify](#spotify) | 3 |
 | [Stripe](#stripe) | 3 |
 | Uber | — |
 | [Visa](#visa) | 5 |
@@ -118,6 +118,7 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Internship -  Machine Learning Research (recurrent models \| generative models \|  interpretability)](https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability) 🆕 | AI/ML | — | Barcelona | 2026-12-04 |
 | [Machine Learning Research Intern (PhD), Science of Training, Cambridge UK](https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk) 🆕 | AI/ML | PhD | Cambridge | 2026-12-01 |
 | [Software Engineering Intern, Creativity Apps - Copenhagen, Denmark](https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark) 🆕 | Software | — | Copenhagen | 2026-11-30 |
 | [Internship - Software Development Engineer](https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer) 🆕 | Software | — | Munich | 2026-11-30 |
@@ -186,6 +187,7 @@ API every 6 hours by GitHub Actions.
 | [Application Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=146923) 🆕 | Software | — | Vilnius, Lithuania | — |
 | [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) 🆕 | Backend/Infra | — | Waterford, Ireland | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
+| [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) | Backend/Infra | MS | Ehningen, Germany | — |
 | [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
 | [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) | Software | MS | Ehningen, Germany | — |
 | [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) | Software | — | Ehningen, Germany | — |
@@ -246,13 +248,12 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) 🆕 | AI/ML | — | Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge | 2026-11-30 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
-| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557044053) | Software | — | Finland, Satakunta, Tampere | 2026-11-22 |
-| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) | Software | — | Germany, Baden-Württemberg, Stuttgart | 2026-11-19 |
+| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557044053) | Software | — | Finland, Pirkanmaa, Tampere | 2026-11-22 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-19 |
 | [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640) | Data | PhD | Switzerland, Zürich, Zürich | 2026-11-19 |
 | [Cambridge Internship Program: MSRC AI Security Research](https://apply.careers.microsoft.com/careers/job/1970393557070382) | Security | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-11 |
-| [Cambridge Internship Program Azure Research, Security and Privacy](https://apply.careers.microsoft.com/careers/job/1970393557050102) | Security | — | United Kingdom, Cambridgeshire, Cambridge | 2026-10-30 |
 | [Cloud Solution Architecture Intern](https://apply.careers.microsoft.com/careers/job/1970393556998387) | Backend/Infra | — | Belgium, Brussels Region, Brussels | 2026-09-14 |
 
 ## NVIDIA
@@ -303,6 +304,14 @@ API every 6 hours by GitHub Actions.
 | [Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)](https://careers.snowflake.com/us/en/job/e8e69bfe-22b4-4abe-b2cb-f60a73f190d5) | Data | — | Warsaw, Poland | 2026-11-11 |
 | [Software Engineer Intern AI/ML - Warsaw (2027)](https://careers.snowflake.com/us/en/job/e11c70eb-0800-4363-b609-264610878dce) | AI/ML | — | Warsaw, Poland | 2026-10-12 |
 | [Software Engineer Intern - Berlin (2027)](https://careers.snowflake.com/us/en/job/36706ca8-ea03-4bfb-91dc-c5fa1f0dc17e) | Software | — | Berlin, Germany | 2026-09-29 |
+
+## Spotify
+
+| Role | Category | Degree | Location | Posted | First seen |
+|---|---|---|---|---|---|
+| [2027 Summer Internship, Research Scientist, PhD, Personalization (Stockholm)](https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-personalization-stockholm) 🆕 | AI/ML | PhD | Stockholm | — |
+| [2027 Summer Internship, Research Scientist, PhD, Personalization (London)](https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-personalization-london) 🆕 | AI/ML | PhD | London | — |
+| [2027 Summer Internship, Research Scientist, PhD, Content Platform (London)](https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-content-platform-london) 🆕 | AI/ML | PhD | London | — |
 
 ## Stripe
 
