@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-05 20:32:38 UTC** · 📌 **173** open internships
+> 🕐 Last updated: **2026-12-06 07:34:02 UTC** · 📌 **173** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -185,7 +185,7 @@ API every 6 hours by GitHub Actions.
 | [Software Developer Intern 2027 (12 month Placement)](https://careers.ibm.com/careers/JobDetail?jobId=147282) 🆕 | Software | — | Hursley, United Kingdom | — |
 | [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) 🆕 | Software | — | Ehningen, Germany | — |
 | [Application Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=146923) 🆕 | Software | — | Vilnius, Lithuania | — |
-| [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) 🆕 | Backend/Infra | — | Waterford, Ireland | — |
+| [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) | Backend/Infra | — | Waterford, Ireland | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
 | [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) | Backend/Infra | MS | Ehningen, Germany | — |
 | [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
@@ -249,7 +249,7 @@ API every 6 hours by GitHub Actions.
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) 🆕 | AI/ML | — | Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge | 2026-11-30 |
-| [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
+| [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
 | [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557044053) | Software | — | Finland, Pirkanmaa, Tampere | 2026-11-22 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-19 |
 | [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640) | Data | PhD | Switzerland, Zürich, Zürich | 2026-11-19 |
