@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-06 20:34:35 UTC** · 📌 **173** open internships
+> 🕐 Last updated: **2026-12-07 08:09:59 UTC** · 📌 **174** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -21,7 +21,7 @@ API every 6 hours by GitHub Actions.
 | Airbnb | — |
 | [Amazon](#amazon) | 41 |
 | Anthropic | — |
-| [Apple](#apple) | 17 |
+| [Apple](#apple) | 18 |
 | Bloomberg | — |
 | [Cisco](#cisco) | 1 |
 | Cloudflare | — |
@@ -118,6 +118,7 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Internship - Applied Machine Learning - Developer Publications Intelligence](https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence) 🆕 | AI/ML | — | London | 2026-12-07 |
 | [Internship -  Machine Learning Research (recurrent models \| generative models \|  interpretability)](https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability) 🆕 | AI/ML | — | Barcelona | 2026-12-04 |
 | [Machine Learning Research Intern (PhD), Science of Training, Cambridge UK](https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk) 🆕 | AI/ML | PhD | Cambridge | 2026-12-01 |
 | [Software Engineering Intern, Creativity Apps - Copenhagen, Denmark](https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark) 🆕 | Software | — | Copenhagen | 2026-11-30 |
