@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-08 02:03:28 UTC** · 📌 **171** open internships
+> 🕐 Last updated: **2026-12-08 18:24:59 UTC** · 📌 **168** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -19,9 +19,9 @@ API every 6 hours by GitHub Actions.
 |---|---|
 | [Adobe](#adobe) | 4 |
 | Airbnb | — |
-| [Amazon](#amazon) | 41 |
+| [Amazon](#amazon) | 40 |
 | Anthropic | — |
-| [Apple](#apple) | 18 |
+| [Apple](#apple) | 17 |
 | Bloomberg | — |
 | [Cisco](#cisco) | 1 |
 | Cloudflare | — |
@@ -39,7 +39,7 @@ API every 6 hours by GitHub Actions.
 | [NVIDIA](#nvidia) | 11 |
 | Netflix | — |
 | OpenAI | — |
-| [Oracle](#oracle) | 1 |
+| Oracle | — |
 | PayPal | — |
 | [Perplexity AI](#perplexity-ai) | 3 |
 | [Pinterest](#pinterest) | 4 |
@@ -110,7 +110,6 @@ API every 6 hours by GitHub Actions.
 | [2027 Software Dev Engineer Intern - Italy](https://www.amazon.jobs/en/jobs/10555867/2027-software-dev-engineer-intern-italy) | Software | — | Turin, Piedmont, ITA | 2026-09-22 |
 | [2027 Software Dev Engineer Intern - United Kingdom](https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | Software | — | London, England, GBR | 2026-09-21 |
 | [2027 Software Dev Engineer Intern - Luxembourg](https://www.amazon.jobs/en/jobs/10554706/2027-software-dev-engineer-intern-luxembourg) | Software | — | Luxembourg, LUX | 2026-09-21 |
-| [2027 Software Dev Engineer Intern - Iași, Romania](https://www.amazon.jobs/en/jobs/10554652/2027-software-dev-engineer-intern-ia-i-romania) | Software | — | Iasi, ROU | 2026-09-21 |
 | [2027 Software Dev Engineer Intern - Germany](https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany) | Software | — | Berlin, Berlin, DEU | 2026-09-21 |
 | [2027 Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern) | Software | — | Dublin, IRL | 2026-05-13 |
 
@@ -126,7 +125,6 @@ API every 6 hours by GitHub Actions.
 | [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research) 🆕 | AI/ML | — | Paris | 2026-11-30 |
 | [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research) 🆕 | AI/ML | — | Paris | 2026-11-30 |
 | [Internship - Agentic Data Generation for High-Fidelity Personal Data, Global Siri](https://jobs.apple.com/en-us/details/200696800/internship-agentic-data-generation-for-high-fidelity-personal-data-global-siri) | Data | — | Barcelona | 2026-11-25 |
-| [Internship - Machine Learning Research - Speech-to-Speech Translation](https://jobs.apple.com/en-us/details/200692236/internship-machine-learning-research-speech-to-speech-translation) | AI/ML | — | Aachen | 2026-11-24 |
 | [Internship - Software Development Intern - Core OS](https://jobs.apple.com/en-us/details/200694476/internship-software-development-intern-core-os) | Software | — | Prague | 2026-11-12 |
 | [Camera Software (Intern)](https://jobs.apple.com/en-us/details/200694477/camera-software-intern) | Software | — | Cambridge | 2026-11-12 |
 | [Virtualization Software Engineering Internship, CoreOS](https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos) | Backend/Infra | — | London | 2026-11-10 |
@@ -183,7 +181,7 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Software Developer Intern 2027 (12 month Placement)](https://careers.ibm.com/careers/JobDetail?jobId=147282) 🆕 | Software | — | Hursley, United Kingdom | — |
+| [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) 🆕 | Software | — | Ehningen, Germany | — |
 | [Application Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=146923) 🆕 | Software | — | Vilnius, Lithuania | — |
 | [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) | Backend/Infra | — | Waterford, Ireland | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
@@ -270,12 +268,6 @@ API every 6 hours by GitHub Actions.
 | [Robotics Simulation and Evaluation PhD Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Robotics-Simulation-and-Evaluation-PhD-Intern---Summer-2027_JR2027531) | AI/ML | PhD | Switzerland, Zurich | 2026-10-10 |
 | [PhD Research Intern, Robotics - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Robotics---Summer-2027_JR2027294) | AI/ML | PhD | Switzerland, Zurich | 2026-10-10 |
 | [PhD Research Intern, Autonomous Systems and Physical AI Research - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024606-1) | AI/ML | PhD | Switzerland, Zurich | 2026-09-29 |
-
-## Oracle
-
-| Role | Category | Degree | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [Intern as Software Engineer - part time](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351109) | Software | — | BRNO, Czech Republic | 2026-11-23 |
 
 ## Perplexity AI
 
