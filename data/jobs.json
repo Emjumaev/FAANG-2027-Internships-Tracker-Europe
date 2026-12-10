@@ -1014,6 +1014,21 @@
       "title": "2027 Software Dev Engineer Internship, AWS EC2",
       "url": "https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2"
     },
+    "amazon:10625663": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10625663",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "posted": "2026-12-10",
+      "title": "SLAM / Computer Vision Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr"
+    },
     "amazon:3072042": {
       "active": false,
       "category": "Software",
@@ -1463,18 +1478,18 @@
       "url": "https://jobs.apple.com/en-us/details/200689695/ai-ml-internship-self-improving-ai-agents-for-cybersecurity-sear"
     },
     "apple:200689711": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-11-24",
       "company": "Apple",
       "degrees": [],
       "external_id": "200689711",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-10",
       "locations": [
         "Munich"
       ],
-      "posted": "2026-10-19",
+      "posted": "2026-12-10",
       "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
       "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte"
     },
@@ -1511,9 +1526,9 @@
       "url": "https://jobs.apple.com/en-us/details/200690044/software-engineer-intern-icloud-platform"
     },
     "apple:200690125": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-10-28",
+      "closed": "2026-12-10",
       "company": "Apple",
       "degrees": [],
       "external_id": "200690125",
@@ -2775,8 +2790,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-10",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
@@ -2839,8 +2855,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-10",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -5104,7 +5121,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5119,7 +5136,7 @@
       "degrees": [],
       "external_id": "REF089625W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "locations": [
         "DE - Frankfurt, Germany"
       ],
@@ -5134,7 +5151,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5149,7 +5166,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -5158,8 +5175,9 @@
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/ES---Madrid-Spain/Consulting---Analytics-Summer-Intern_REF089917W-1"
     },
     "visa:REF090118W": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-10",
       "company": "Visa",
       "degrees": [],
       "external_id": "REF090118W",
@@ -5363,5 +5381,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-10T03:04:13Z"
+  "updated_at": "2026-12-10T22:42:40Z"
 }
