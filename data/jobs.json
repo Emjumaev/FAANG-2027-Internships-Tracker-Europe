@@ -1046,8 +1046,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh"
     },
     "amazon:10630604": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-16",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10630604",
@@ -2830,14 +2831,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-10",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-16",
       "locations": [
         "Waterford, Ireland"
       ],
@@ -4917,6 +4918,21 @@
       "title": "Machine Learning Intern 2027 (Dublin)",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922"
     },
+    "salesforce:JR372193": {
+      "active": true,
+      "category": "Data",
+      "company": "Salesforce",
+      "degrees": [],
+      "external_id": "JR372193",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "locations": [
+        "France - Paris"
+      ],
+      "posted": "2026-12-16",
+      "title": "Data Analyst Interns",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193"
+    },
     "snowflake:1181b78f-cef2-4078-970f-ebdf96fbeca5": {
       "active": true,
       "category": "Backend/Infra",
@@ -5471,5 +5487,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-16T08:37:06Z"
+  "updated_at": "2026-12-16T21:07:53Z"
 }
