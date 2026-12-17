@@ -1046,14 +1046,14 @@
       "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh"
     },
     "amazon:10630604": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-16",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10630604",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Munich, Bavaria, DEU"
       ],
@@ -1791,9 +1791,9 @@
       "url": "https://jobs.apple.com/en-us/details/200694900/defensive-ai-security-intern-paris-france"
     },
     "apple:200695155": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-11-23",
+      "closed": "2026-12-17",
       "company": "Apple",
       "degrees": [],
       "external_id": "200695155",
@@ -2619,9 +2619,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-14",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "135502",
@@ -2831,9 +2831,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-10",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
@@ -5020,7 +5020,7 @@
       "locations": [
         "France - Paris"
       ],
-      "posted": "2026-12-17",
+      "posted": "2026-12-16",
       "title": "Data Analyst Interns",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193"
     },
@@ -5318,7 +5318,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5327,8 +5327,9 @@
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/NL---Amsterdam-Netherlands/Consulting---Analytics-Summer-Intern_REF089622W-2"
     },
     "visa:REF089625W": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-17",
       "company": "Visa",
       "degrees": [],
       "external_id": "REF089625W",
@@ -5348,7 +5349,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5363,7 +5364,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -5578,5 +5579,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-17T05:54:39Z"
+  "updated_at": "2026-12-17T13:04:58Z"
 }
