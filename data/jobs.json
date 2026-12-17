@@ -1061,6 +1061,21 @@
       "title": "Business Developer Intern - 2027 - 6 months",
       "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months"
     },
+    "amazon:10631867": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10631867",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "locations": [
+        "Berlin, Berlin, DEU"
+      ],
+      "posted": "2026-12-17",
+      "title": "Software Dev Engineer Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
+    },
     "amazon:3072042": {
       "active": false,
       "category": "Software",
@@ -2619,7 +2634,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-17",
       "company": "IBM",
@@ -2831,7 +2846,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-17",
       "company": "IBM",
@@ -5010,8 +5025,9 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922"
     },
     "salesforce:JR372193": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-17",
       "company": "Salesforce",
       "degrees": [],
       "external_id": "JR372193",
@@ -5579,5 +5595,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-17T13:04:58Z"
+  "updated_at": "2026-12-17T22:12:07Z"
 }
