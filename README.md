@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-16 21:07:53 UTC** · 📌 **151** open internships
+> 🕐 Last updated: **2026-12-17 05:54:39 UTC** · 📌 **156** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -39,7 +39,7 @@ API every 6 hours by GitHub Actions.
 | Jane Street | — |
 | Mastercard | — |
 | [Meta](#meta) | 23 |
-| [Microsoft](#microsoft) | 4 |
+| [Microsoft](#microsoft) | 9 |
 | [NVIDIA](#nvidia) | 11 |
 | Netflix | — |
 | OpenAI | — |
@@ -233,9 +233,14 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) 🆕 | Software | — | Spain, Barcelona, Barcelona | 2026-12-16 |
+| [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
+| [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
+| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
+| [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
+| [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-19 |
-| [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640) | Data | PhD | Switzerland, Zürich, Zürich | 2026-11-19 |
 | [Cloud Solution Architecture Intern](https://apply.careers.microsoft.com/careers/job/1970393556998387) | Backend/Infra | — | Belgium, Brussels Region, Brussels | 2026-09-14 |
 
 ## NVIDIA
@@ -275,7 +280,7 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Data Analyst Interns](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193) 🆕 | Data | — | France - Paris | 2026-12-16 |
+| [Data Analyst Interns](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193) 🆕 | Data | — | France - Paris | 2026-12-17 |
 
 ## Snowflake
 
