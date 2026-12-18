@@ -1063,7 +1063,7 @@
     },
     "amazon:10631867": {
       "active": true,
-      "category": "Software",
+      "category": "Backend/Infra",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10631867",
@@ -1073,8 +1073,23 @@
         "Berlin, Berlin, DEU"
       ],
       "posted": "2026-12-17",
-      "title": "Software Dev Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
+      "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
+      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift"
+    },
+    "amazon:10631868": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10631868",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Dresden, Saxony, DEU"
+      ],
+      "posted": "2026-12-17",
+      "title": "Software Dev Engineer Internship, Amazon Linux",
+      "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux"
     },
     "amazon:10633146": {
       "active": true,
@@ -2007,6 +2022,21 @@
       "posted": "2026-12-07",
       "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
       "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence"
+    },
+    "apple:200701681": {
+      "active": true,
+      "category": "Data",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200701681",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Cambridge"
+      ],
+      "posted": "2026-12-18",
+      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+      "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation"
     },
     "cisco:2005347": {
       "active": false,
@@ -2943,8 +2973,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:149456": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "149456",
@@ -2971,6 +3002,21 @@
       "posted": null,
       "title": "Internship - AI Performance on IBM Z (f/m/x)",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477"
+    },
+    "ibm:150358": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150358",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Rueschlikon, Switzerland"
+      ],
+      "posted": null,
+      "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
     "intel:JR0284874": {
       "active": false,
@@ -3661,8 +3707,9 @@
       "url": "https://www.metacareers.com/jobs/1463189352436520"
     },
     "meta:1464655882214150": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Meta",
       "degrees": [],
       "external_id": "1464655882214150",
@@ -3692,6 +3739,21 @@
       "posted": null,
       "title": "Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)",
       "url": "https://www.metacareers.com/jobs/1476285977740386"
+    },
+    "meta:1584010830440215": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [],
+      "external_id": "1584010830440215",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Zurich, Switzerland"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+      "url": "https://www.metacareers.com/jobs/1584010830440215"
     },
     "meta:1642811797633951": {
       "active": false,
@@ -3954,6 +4016,23 @@
       "posted": null,
       "title": "Research Scientist Intern, Generative AI & Computational Photography (PhD)",
       "url": "https://www.metacareers.com/jobs/2572072169967580"
+    },
+    "meta:2700681457060166": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2700681457060166",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "London, UK"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166"
     },
     "meta:29859210493681744": {
       "active": false,
@@ -5349,7 +5428,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5380,7 +5459,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5395,7 +5474,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -5610,5 +5689,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-18T12:51:29Z"
+  "updated_at": "2026-12-18T22:08:06Z"
 }
