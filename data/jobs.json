@@ -1076,6 +1076,21 @@
       "title": "Software Dev Engineer Intern",
       "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
     },
+    "amazon:10633146": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10633146",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "posted": "2026-12-18",
+      "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+      "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+    },
     "amazon:3072042": {
       "active": false,
       "category": "Software",
@@ -2634,14 +2649,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "135502",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -2846,14 +2861,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "Waterford, Ireland"
       ],
@@ -5595,5 +5610,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-18T05:29:10Z"
+  "updated_at": "2026-12-18T12:51:29Z"
 }
