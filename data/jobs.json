@@ -2957,9 +2957,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-10",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -5443,7 +5443,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5474,7 +5474,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5489,7 +5489,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -5704,5 +5704,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-19T17:06:31Z"
+  "updated_at": "2026-12-19T21:21:55Z"
 }
