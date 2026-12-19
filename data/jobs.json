@@ -4225,7 +4225,7 @@
       "degrees": [],
       "external_id": "1970393556998387",
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "Belgium, Brussels Region, Brussels"
       ],
@@ -4534,7 +4534,7 @@
       "degrees": [],
       "external_id": "1970393557075448",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4565,7 +4565,7 @@
       "degrees": [],
       "external_id": "1970393557106762",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4597,7 +4597,7 @@
       "degrees": [],
       "external_id": "1970393557138158",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4612,7 +4612,7 @@
       "degrees": [],
       "external_id": "1970393557138162",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4627,7 +4627,7 @@
       "degrees": [],
       "external_id": "1970393557138179",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4642,7 +4642,7 @@
       "degrees": [],
       "external_id": "1970393557138795",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "Spain, Barcelona, Barcelona"
       ],
@@ -4657,7 +4657,7 @@
       "degrees": [],
       "external_id": "1970393557138802",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4672,13 +4672,28 @@
       "degrees": [],
       "external_id": "1970393557138809",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
       "posted": "2026-12-16",
       "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809"
+    },
+    "microsoft:1970393557139610": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Microsoft",
+      "degrees": [],
+      "external_id": "1970393557139610",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "locations": [
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "posted": "2026-12-17",
+      "title": "Cambridge Research Intern - Systems for efficient LLM inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610"
     },
     "nvidia:JR2012814": {
       "active": false,
@@ -5689,5 +5704,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-19T05:12:50Z"
+  "updated_at": "2026-12-19T12:06:41Z"
 }
