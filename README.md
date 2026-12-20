@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-20 17:24:44 UTC** · 📌 **158** open internships
+> 🕐 Last updated: **2026-12-20 21:39:52 UTC** · 📌 **159** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -34,7 +34,7 @@ API every 6 hours by GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 1 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 8 |
+| [IBM](#ibm) | 9 |
 | [Intel](#intel) | 17 |
 | Jane Street | — |
 | Mastercard | — |
@@ -176,6 +176,7 @@ API every 6 hours by GitHub Actions.
 | [Low-Latency Query Processing on Fresh Data for Agentic Workloads](https://careers.ibm.com/careers/JobDetail?jobId=150358) 🆕 | Data | — | Rueschlikon, Switzerland | — |
 | [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) 🆕 | AI/ML | — | Ehningen, Germany | — |
 | [IBM Internship Security Consultant with French/German](https://careers.ibm.com/careers/JobDetail?jobId=148378) | Security | — | Bucharest, Romania | — |
+| [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) | Backend/Infra | — | Waterford, Ireland | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
 | [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
 | [Research Intern 2027 (3 months)  - Security & Privacy](https://careers.ibm.com/careers/JobDetail?jobId=134827) | Security | — | Dublin, Ireland | — |

@@ -2891,14 +2891,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "locations": [
         "Waterford, Ireland"
       ],
@@ -5705,5 +5705,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-20T17:24:44Z"
+  "updated_at": "2026-12-20T21:39:52Z"
 }
