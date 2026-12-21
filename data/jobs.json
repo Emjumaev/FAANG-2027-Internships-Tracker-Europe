@@ -2134,6 +2134,36 @@
       "title": "Wireless Software Engineer_ Intern",
       "url": "https://careers.cisco.com/global/en/job/2025061"
     },
+    "cisco:2034845": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Cisco",
+      "degrees": [],
+      "external_id": "2034845",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Krakow, Poland"
+      ],
+      "posted": "2026-12-21",
+      "title": "Software Engineer Intern (Backend)",
+      "url": "https://careers.cisco.com/global/en/job/2034845"
+    },
+    "cisco:2034846": {
+      "active": true,
+      "category": "Frontend",
+      "company": "Cisco",
+      "degrees": [],
+      "external_id": "2034846",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Krakow, Poland"
+      ],
+      "posted": "2026-12-21",
+      "title": "Software Engineer Intern (Frontend)",
+      "url": "https://careers.cisco.com/global/en/job/2034846"
+    },
     "databricks:6866531002": {
       "active": true,
       "category": "Software",
@@ -2150,8 +2180,9 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002"
     },
     "databricks:6866534002": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-21",
       "company": "Databricks",
       "degrees": [],
       "external_id": "6866534002",
@@ -2957,9 +2988,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-19",
+      "closed": "2026-12-21",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -3506,7 +3537,7 @@
       ],
       "external_id": "1050177734644029",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Paris, France"
       ],
@@ -3541,7 +3572,7 @@
       ],
       "external_id": "1122232790428355",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -3577,7 +3608,7 @@
       ],
       "external_id": "1139996808441103",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -3595,7 +3626,7 @@
       ],
       "external_id": "1165781989214784",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -3612,7 +3643,7 @@
       ],
       "external_id": "1296888565955935",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Cork, Ireland"
       ],
@@ -3629,7 +3660,7 @@
       ],
       "external_id": "1382697917119311",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Cambridge, UK"
       ],
@@ -3664,7 +3695,7 @@
       ],
       "external_id": "1418948513778654",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -3681,7 +3712,7 @@
       ],
       "external_id": "1420325362923811",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -3698,7 +3729,7 @@
       ],
       "external_id": "1463189352436520",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Paris, France"
       ],
@@ -3747,7 +3778,7 @@
       "degrees": [],
       "external_id": "1584010830440215",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -3774,8 +3805,9 @@
       "url": "https://www.metacareers.com/jobs/1642811797633951"
     },
     "meta:1647286810370437": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-21",
       "company": "Meta",
       "degrees": [
         "MS"
@@ -3834,7 +3866,7 @@
       ],
       "external_id": "1811645993254851",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -3851,7 +3883,7 @@
       ],
       "external_id": "1847186939636437",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -3868,7 +3900,7 @@
       ],
       "external_id": "1886039392386822",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Paris, France"
       ],
@@ -3885,7 +3917,7 @@
       ],
       "external_id": "1886852912490515",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -3902,7 +3934,7 @@
       ],
       "external_id": "2082008865811696",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -3938,7 +3970,7 @@
       ],
       "external_id": "2281070982817094",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -3955,7 +3987,7 @@
       ],
       "external_id": "2288012098648243",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Cambridge, UK"
       ],
@@ -3972,7 +4004,7 @@
       ],
       "external_id": "2381366716034460",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Paris, France"
       ],
@@ -4006,7 +4038,7 @@
       ],
       "external_id": "2572072169967580",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Burlingame, CA",
         "Cambridge, MA",
@@ -4026,7 +4058,7 @@
       ],
       "external_id": "2700681457060166",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -4096,7 +4128,7 @@
       ],
       "external_id": "848358355026771",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -4131,7 +4163,7 @@
       ],
       "external_id": "969100159096154",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Paris, France"
       ],
@@ -4146,7 +4178,7 @@
       "degrees": [],
       "external_id": "994737396214791",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London, UK"
       ],
@@ -5151,8 +5183,9 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193"
     },
     "snowflake:1181b78f-cef2-4078-970f-ebdf96fbeca5": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-21",
       "company": "Snowflake",
       "degrees": [],
       "external_id": "1181b78f-cef2-4078-970f-ebdf96fbeca5",
@@ -5705,5 +5738,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-21T05:41:05Z"
+  "updated_at": "2026-12-21T15:18:15Z"
 }
