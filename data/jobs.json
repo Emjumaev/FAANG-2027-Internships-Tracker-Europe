@@ -3006,8 +3006,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:148980": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "148980",
@@ -3704,8 +3705,9 @@
       "url": "https://www.metacareers.com/jobs/1414858330673000"
     },
     "meta:1418948513778654": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -3739,8 +3741,9 @@
       "url": "https://www.metacareers.com/jobs/1420325362923811"
     },
     "meta:1463189352436520": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -5816,5 +5819,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-22T14:03:53Z"
+  "updated_at": "2026-12-22T23:08:51Z"
 }
