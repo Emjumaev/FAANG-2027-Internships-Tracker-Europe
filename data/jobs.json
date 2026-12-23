@@ -1962,8 +1962,9 @@
       "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research"
     },
     "apple:200697050": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Apple",
       "degrees": [
         "PhD"
@@ -2712,7 +2713,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-23",
       "company": "IBM",
@@ -2958,14 +2959,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146757"
     },
     "ibm:146923": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-14",
       "company": "IBM",
       "degrees": [],
       "external_id": "146923",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-23",
       "locations": [
         "Vilnius, Lithuania"
       ],
@@ -2990,9 +2991,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-21",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -4066,8 +4067,9 @@
       "url": "https://www.metacareers.com/jobs/2558941294546763"
     },
     "meta:2572072169967580": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -4287,8 +4289,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556991724"
     },
     "microsoft:1970393556998387": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-23",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393556998387",
@@ -4634,7 +4637,7 @@
       "degrees": [],
       "external_id": "1970393557106762",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4666,7 +4669,7 @@
       "degrees": [],
       "external_id": "1970393557138158",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4681,7 +4684,7 @@
       "degrees": [],
       "external_id": "1970393557138162",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4696,7 +4699,7 @@
       "degrees": [],
       "external_id": "1970393557138179",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4711,7 +4714,7 @@
       "degrees": [],
       "external_id": "1970393557138795",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "Spain, Barcelona, Barcelona"
       ],
@@ -4726,7 +4729,7 @@
       "degrees": [],
       "external_id": "1970393557138802",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4741,7 +4744,7 @@
       "degrees": [],
       "external_id": "1970393557138809",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4756,13 +4759,28 @@
       "degrees": [],
       "external_id": "1970393557139610",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
       "posted": "2026-12-17",
       "title": "Cambridge Research Intern - Systems for efficient LLM inference",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610"
+    },
+    "microsoft:1970393557140133": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Microsoft",
+      "degrees": [],
+      "external_id": "1970393557140133",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "posted": "2026-12-21",
+      "title": "Applied Scientist Intern - Multi-Person Tracking",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133"
     },
     "nvidia:JR2012814": {
       "active": false,
@@ -5835,5 +5853,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-23T13:50:14Z"
+  "updated_at": "2026-12-23T23:00:17Z"
 }
