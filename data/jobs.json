@@ -2712,9 +2712,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "135502",
@@ -3066,6 +3066,21 @@
       "posted": null,
       "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
+    },
+    "ibm:150604": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150604",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "Brasov, Romania"
+      ],
+      "posted": null,
+      "title": "IBM Internship Azure Cloud Developer with French or German language",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604"
     },
     "intel:JR0284874": {
       "active": false,
@@ -5558,7 +5573,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5589,7 +5604,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5598,8 +5613,9 @@
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2"
     },
     "visa:REF089917W": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-23",
       "company": "Visa",
       "degrees": [],
       "external_id": "REF089917W",
@@ -5819,5 +5835,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-23T06:04:23Z"
+  "updated_at": "2026-12-23T13:50:14Z"
 }
