@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-23 23:00:17 UTC** · 📌 **154** open internships
+> 🕐 Last updated: **2026-12-24 06:06:04 UTC** · 📌 **154** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -77,7 +77,7 @@ API every 6 hours by GitHub Actions.
 | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) 🆕 | AI/ML | — | Zurich, Zurich, CHE | 2026-12-18 |
 | [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) 🆕 | Backend/Infra | — | Berlin, Berlin, DEU | 2026-12-17 |
 | [Software Dev Engineer Internship, Amazon Linux](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) 🆕 | Backend/Infra | — | Dresden, Saxony, DEU | 2026-12-17 |
-| [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) 🆕 | Software | — | Munich, Bavaria, DEU | 2026-12-16 |
+| [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) | Software | — | Munich, Bavaria, DEU | 2026-12-16 |
 | [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) | Software | — | Edinburgh, Scotland, GBR | 2026-12-11 |
 | [Security & Loss Prevention Intern](https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern) | Security | — | Achim, Lower-Saxony, DEU | 2026-11-26 |
 | [Security & Loss Prevention Intern](https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern) | Security | — | Winsen (Luhe), Lower-Saxony, DEU | 2026-11-26 |
@@ -178,7 +178,7 @@ API every 6 hours by GitHub Actions.
 |---|---|---|---|---|---|
 | [IBM Internship Azure Cloud Developer with French or German language](https://careers.ibm.com/careers/JobDetail?jobId=150604) 🆕 | Backend/Infra | — | Brasov, Romania | — |
 | [Low-Latency Query Processing on Fresh Data for Agentic Workloads](https://careers.ibm.com/careers/JobDetail?jobId=150358) 🆕 | Data | — | Rueschlikon, Switzerland | — |
-| [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) 🆕 | AI/ML | — | Ehningen, Germany | — |
+| [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) | AI/ML | — | Ehningen, Germany | — |
 | [Application Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=146923) | Software | — | Vilnius, Lithuania | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
 | [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
