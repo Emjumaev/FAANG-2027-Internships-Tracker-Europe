@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-24 13:54:48 UTC** · 📌 **154** open internships
+> 🕐 Last updated: **2026-12-24 22:56:40 UTC** · 📌 **153** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -43,7 +43,7 @@ API every 6 hours by GitHub Actions.
 | [NVIDIA](#nvidia) | 11 |
 | Netflix | — |
 | OpenAI | — |
-| [Oracle](#oracle) | 4 |
+| [Oracle](#oracle) | 3 |
 | PayPal | — |
 | [Perplexity AI](#perplexity-ai) | 3 |
 | [Pinterest](#pinterest) | 4 |
@@ -269,7 +269,6 @@ API every 6 hours by GitHub Actions.
 | [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) 🆕 | Backend/Infra | — | READING, United Kingdom | 2026-12-21 |
 | [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) 🆕 | Backend/Infra | — | READING, United Kingdom | 2026-12-21 |
 | [Account Cloud Engineer (ACE) Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943) 🆕 | Backend/Infra | — | LONDON, United Kingdom | 2026-12-21 |
-| [AI Platform & Strategy Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944) 🆕 | AI/ML | — | LONDON, United Kingdom | 2026-12-21 |
 
 ## Perplexity AI
 

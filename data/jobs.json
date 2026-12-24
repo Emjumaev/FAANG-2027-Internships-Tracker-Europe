@@ -5115,8 +5115,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943"
     },
     "oracle:354944": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-24",
       "company": "Oracle",
       "degrees": [],
       "external_id": "354944",
@@ -5853,5 +5854,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-24T13:54:48Z"
+  "updated_at": "2026-12-24T22:56:40Z"
 }
