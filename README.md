@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-24 22:56:40 UTC** · 📌 **153** open internships
+> 🕐 Last updated: **2026-12-25 06:02:28 UTC** · 📌 **153** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -75,7 +75,7 @@ API every 6 hours by GitHub Actions.
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) 🆕 | AI/ML | — | Zurich, Zurich, CHE | 2026-12-18 |
-| [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) 🆕 | Backend/Infra | — | Berlin, Berlin, DEU | 2026-12-17 |
+| [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) | Backend/Infra | — | Berlin, Berlin, DEU | 2026-12-17 |
 | [Software Dev Engineer Internship, Amazon Linux](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) 🆕 | Backend/Infra | — | Dresden, Saxony, DEU | 2026-12-17 |
 | [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) | Software | — | Munich, Bavaria, DEU | 2026-12-16 |
 | [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) | Software | — | Edinburgh, Scotland, GBR | 2026-12-11 |
@@ -238,12 +238,12 @@ API every 6 hours by GitHub Actions.
 |---|---|---|---|---|---|
 | [Applied Scientist Intern - Multi-Person Tracking](https://apply.careers.microsoft.com/careers/job/1970393557140133) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-21 |
 | [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-17 |
-| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) 🆕 | Software | — | Spain, Barcelona, Barcelona | 2026-12-16 |
-| [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
-| [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
-| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
-| [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
-| [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
+| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) | Software | — | Spain, Barcelona, Barcelona | 2026-12-16 |
+| [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
+| [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-16 |
+| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
+| [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
+| [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
 
 ## NVIDIA
