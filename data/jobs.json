@@ -4637,7 +4637,7 @@
       "degrees": [],
       "external_id": "1970393557106762",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4669,7 +4669,7 @@
       "degrees": [],
       "external_id": "1970393557138158",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4684,7 +4684,7 @@
       "degrees": [],
       "external_id": "1970393557138162",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4699,7 +4699,7 @@
       "degrees": [],
       "external_id": "1970393557138179",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4714,7 +4714,7 @@
       "degrees": [],
       "external_id": "1970393557138795",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "Spain, Barcelona, Barcelona"
       ],
@@ -4729,7 +4729,7 @@
       "degrees": [],
       "external_id": "1970393557138802",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4744,7 +4744,7 @@
       "degrees": [],
       "external_id": "1970393557138809",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4759,7 +4759,7 @@
       "degrees": [],
       "external_id": "1970393557139610",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4774,13 +4774,28 @@
       "degrees": [],
       "external_id": "1970393557140133",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
       "posted": "2026-12-21",
       "title": "Applied Scientist Intern - Multi-Person Tracking",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133"
+    },
+    "microsoft:1970393557158988": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Microsoft",
+      "degrees": [],
+      "external_id": "1970393557158988",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "locations": [
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "posted": "2026-12-24",
+      "title": "Research Internship - Robotics and Control",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988"
     },
     "nvidia:JR2012814": {
       "active": false,
@@ -5854,5 +5869,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-25T13:48:08Z"
+  "updated_at": "2026-12-25T22:57:11Z"
 }
