@@ -2729,9 +2729,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135502"
     },
     "ibm:137019": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-11-14",
+      "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "137019",
@@ -5869,5 +5869,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-27T13:16:41Z"
+  "updated_at": "2026-12-27T22:20:17Z"
 }
