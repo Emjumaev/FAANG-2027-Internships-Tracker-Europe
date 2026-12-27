@@ -5607,7 +5607,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5638,7 +5638,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5869,5 +5869,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-27T05:47:32Z"
+  "updated_at": "2026-12-27T13:16:41Z"
 }
