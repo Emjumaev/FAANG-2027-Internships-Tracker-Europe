@@ -2777,7 +2777,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138755"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-08",
       "company": "IBM",
@@ -2786,7 +2786,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-28",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -3067,6 +3067,21 @@
       "posted": null,
       "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
+    },
+    "ibm:150602": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150602",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "locations": [
+        "Bucharest, Romania"
+      ],
+      "posted": null,
+      "title": "IBM internship Azure Cloud Developer with French or German language",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150602"
     },
     "ibm:150604": {
       "active": true,
@@ -5115,8 +5130,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351109"
     },
     "oracle:354943": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-28",
       "company": "Oracle",
       "degrees": [],
       "external_id": "354943",
@@ -5869,5 +5885,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-28T06:28:47Z"
+  "updated_at": "2026-12-28T22:31:19Z"
 }
