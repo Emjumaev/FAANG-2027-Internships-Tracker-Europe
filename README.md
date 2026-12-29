@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-29 07:07:50 UTC** · 📌 **154** open internships
+> 🕐 Last updated: **2026-12-29 20:01:05 UTC** · 📌 **152** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -34,12 +34,12 @@ API every 6 hours by GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 1 |
 | [Hudson River Trading](#hudson-river-trading) | 1 |
-| [IBM](#ibm) | 10 |
+| [IBM](#ibm) | 9 |
 | [Intel](#intel) | 17 |
 | Jane Street | — |
 | Mastercard | — |
 | [Meta](#meta) | 19 |
-| [Microsoft](#microsoft) | 10 |
+| [Microsoft](#microsoft) | 9 |
 | [NVIDIA](#nvidia) | 11 |
 | Netflix | — |
 | OpenAI | — |
@@ -176,7 +176,6 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [IBM internship Azure Cloud Developer with French or German language](https://careers.ibm.com/careers/JobDetail?jobId=150602) 🆕 | Backend/Infra | — | Bucharest, Romania | — |
 | [IBM Internship Azure Cloud Developer with French or German language](https://careers.ibm.com/careers/JobDetail?jobId=150604) 🆕 | Backend/Infra | — | Brasov, Romania | — |
 | [Low-Latency Query Processing on Fresh Data for Agentic Workloads](https://careers.ibm.com/careers/JobDetail?jobId=150358) | Data | — | Rueschlikon, Switzerland | — |
 | [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) | AI/ML | — | Ehningen, Germany | — |
@@ -246,7 +245,6 @@ API every 6 hours by GitHub Actions.
 | [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
 | [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
 | [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-15 |
-| [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
 
 ## NVIDIA
 

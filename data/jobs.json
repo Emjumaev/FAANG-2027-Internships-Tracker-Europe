@@ -3069,8 +3069,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
     "ibm:150602": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "150602",
@@ -4646,8 +4647,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557076037"
     },
     "microsoft:1970393557106762": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-29",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393557106762",
@@ -4684,7 +4686,7 @@
       "degrees": [],
       "external_id": "1970393557138158",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4699,7 +4701,7 @@
       "degrees": [],
       "external_id": "1970393557138162",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4714,7 +4716,7 @@
       "degrees": [],
       "external_id": "1970393557138179",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4729,7 +4731,7 @@
       "degrees": [],
       "external_id": "1970393557138795",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "Spain, Barcelona, Barcelona"
       ],
@@ -4744,7 +4746,7 @@
       "degrees": [],
       "external_id": "1970393557138802",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4759,7 +4761,7 @@
       "degrees": [],
       "external_id": "1970393557138809",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4774,7 +4776,7 @@
       "degrees": [],
       "external_id": "1970393557139610",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4789,7 +4791,7 @@
       "degrees": [],
       "external_id": "1970393557140133",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -4804,7 +4806,7 @@
       "degrees": [],
       "external_id": "1970393557158988",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -5623,7 +5625,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -5654,7 +5656,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -5885,5 +5887,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-29T07:07:50Z"
+  "updated_at": "2026-12-29T20:01:05Z"
 }
