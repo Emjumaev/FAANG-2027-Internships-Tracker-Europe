@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-28 22:31:19 UTC** · 📌 **154** open internships
+> 🕐 Last updated: **2026-12-29 07:07:50 UTC** · 📌 **154** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -142,8 +142,8 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) 🆕 | Frontend | — | Krakow, Poland | 2026-12-21 |
-| [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) 🆕 | Backend/Infra | — | Krakow, Poland | 2026-12-21 |
+| [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) | Frontend | — | Krakow, Poland | 2026-12-21 |
+| [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) | Backend/Infra | — | Krakow, Poland | 2026-12-21 |
 
 ## Databricks
 
