@@ -2729,14 +2729,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135502"
     },
     "ibm:137019": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "137019",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -2861,9 +2861,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140091"
     },
     "ibm:142013": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-04",
+      "closed": "2026-12-31",
       "company": "IBM",
       "degrees": [],
       "external_id": "142013",
@@ -5887,5 +5887,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-31T14:41:09Z"
+  "updated_at": "2026-12-31T23:40:07Z"
 }
