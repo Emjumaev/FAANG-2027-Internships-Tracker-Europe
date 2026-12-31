@@ -7,7 +7,7 @@ API every 6 hours by GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe](https://emjumaev.github.io/FAANG-2027-Internships-Tracker-Europe/)**
 
-> 🕐 Last updated: **2026-12-31 06:21:12 UTC** · 📌 **151** open internships
+> 🕐 Last updated: **2026-12-31 14:41:09 UTC** · 📌 **154** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -25,7 +25,7 @@ API every 6 hours by GitHub Actions.
 | Airbnb | — |
 | [Amazon](#amazon) | 44 |
 | Anthropic | — |
-| [Apple](#apple) | 13 |
+| [Apple](#apple) | 14 |
 | Bloomberg | — |
 | [Cisco](#cisco) | 2 |
 | Cloudflare | — |
@@ -34,7 +34,7 @@ API every 6 hours by GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 1 |
 | [Hudson River Trading](#hudson-river-trading) | 1 |
-| [IBM](#ibm) | 9 |
+| [IBM](#ibm) | 11 |
 | [Intel](#intel) | 17 |
 | Jane Street | — |
 | Mastercard | — |
@@ -123,6 +123,7 @@ API every 6 hours by GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineering Intern, Apple Services - Dublin, Ireland](https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland) | Software | — | Dublin | 2026-12-31 |
 | [Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) | Data | — | Cambridge | 2026-12-18 |
 | [Internship - Character Animation with Neural Networks](https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks) | Backend/Infra | — | London | 2026-12-07 |
 | [Internship - Applied Machine Learning - Developer Publications Intelligence](https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence) | AI/ML | — | London | 2026-12-07 |
@@ -179,8 +180,10 @@ API every 6 hours by GitHub Actions.
 | [IBM Internship Azure Cloud Developer with French or German language](https://careers.ibm.com/careers/JobDetail?jobId=150604) | Backend/Infra | — | Brasov, Romania | — |
 | [Low-Latency Query Processing on Fresh Data for Agentic Workloads](https://careers.ibm.com/careers/JobDetail?jobId=150358) | Data | — | Rueschlikon, Switzerland | — |
 | [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) | AI/ML | — | Ehningen, Germany | — |
+| [Internship AI Quality Software Engineer  (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=142013) | AI/ML | — | Ehningen, Germany | — |
 | [Application Developer Intern](https://careers.ibm.com/careers/JobDetail?jobId=146923) | Software | — | Vilnius, Lithuania | — |
 | [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) | AI/ML | MS | Ehningen, Germany | — |
+| [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) | Backend/Infra | MS | Ehningen, Germany | — |
 | [Research Intern 2027 (3 months)  - Security & Privacy](https://careers.ibm.com/careers/JobDetail?jobId=134827) | Security | — | Dublin, Ireland | — |
 | [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) | Software | MS | Ehningen, Germany | — |
 | [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) | Software | — | Ehningen, Germany | — |

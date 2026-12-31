@@ -1885,18 +1885,18 @@
       "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer"
     },
     "apple:200695667": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-11-27",
       "company": "Apple",
       "degrees": [],
       "external_id": "200695667",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-31",
       "locations": [
         "Dublin"
       ],
-      "posted": "2026-11-25",
+      "posted": "2026-12-31",
       "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
       "url": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland"
     },
@@ -2777,7 +2777,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138755"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-30",
       "company": "IBM",
@@ -2786,7 +2786,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -2861,14 +2861,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140091"
     },
     "ibm:142013": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-04",
       "company": "IBM",
       "degrees": [],
       "external_id": "142013",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-31",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -5887,5 +5887,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-31T06:21:12Z"
+  "updated_at": "2026-12-31T14:41:09Z"
 }
