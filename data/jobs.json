@@ -3070,9 +3070,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
     "ibm:150602": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-29",
+      "closed": "2027-01-02",
       "company": "IBM",
       "degrees": [],
       "external_id": "150602",
@@ -5888,5 +5888,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2027-01-02T06:10:49Z"
+  "updated_at": "2027-01-02T13:45:37Z"
 }
